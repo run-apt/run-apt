@@ -5,40 +5,40 @@ Origin: Run
 Label: Run
 Suite: stable
 Codename: stable
-Date: Thu, 24 Dec 2026 01:17:26 +0000
+Date: Thu, 24 Dec 2026 08:38:06 +0000
 Architectures: amd64
 Components: main
 Description: Run apt repository
-Date: Thu, 24 Dec 2026 01:17:26 +0000
+Date: Thu, 24 Dec 2026 08:38:06 +0000
 MD5Sum:
- 4d068e1c09ea25ce05227730445c9e5f              200 Release
+ f409fc8009bbd7a22335a13503efeffa              200 Release
  fce62d195704e017b7a11a7de9ef84d4             1079 main/binary-amd64/Packages
- 080da10d81fbace4ea2ac28781aa20b9              573 main/binary-amd64/Packages.gz
+ a9c4f7aefa3541ad59f4e9211c48d23a              573 main/binary-amd64/Packages.gz
 SHA1:
- ef62545931af72e9ebfa8fc0534c0850a89e0f3f              200 Release
+ fba4e4fc176a29eeea843932ba308dda078146c6              200 Release
  4f8c40cc4913007673e9e71d8467e78eed698d15             1079 main/binary-amd64/Packages
- 26b347b58a63fea133fbe236bf4e220dee0f3b0c              573 main/binary-amd64/Packages.gz
+ 059ecb5e990f03c566196451ac73d6c02b3f5816              573 main/binary-amd64/Packages.gz
 SHA256:
- 008ccf57b990bb64b9aaa885731c7009d27b05a92576c333d72a04fd47a56288              200 Release
+ 729f22559cd9cc000b3e5f609cf19463622d52d48a8877560b33836994caf6ff              200 Release
  d6e9e984419fd7b3250044349bc4c360f5c7be2f2a0b3a6c7df2d3ad63e7b5b4             1079 main/binary-amd64/Packages
- 66d0956e8092d4f62d45cf1c4665767288f90bafdf399ac02d575aeda4a35dbf              573 main/binary-amd64/Packages.gz
+ 0f5ec67c6ec00204206013a57889c4e70907a8b862e99177b9e1e3e7b707d242              573 main/binary-amd64/Packages.gz
 SHA512:
- cd0ba5dc0472edd63bfcf1786e1e54980bd58c1934ebef4206c5a66f8ae289ca0682a25ea3596c307bfcd223380232a32653466b69e79ef61cf0f0e06e3e1b79              200 Release
+ 776d4e8f31fa75fb8829afd49ce11d533aec50036514cc742d0da5a6a8804cfbc27f52c283102a978e6897662d9607f48d74b38c7d2eb3753f1299f2c51297a0              200 Release
  55e6ed9f9bfa8f7ab0c1d713b900e50d1796d824338703db85b9bbbe2859e24a12b67c8d8d93411da9c258ae861142934c9d0254269c76c72d0ede49b852449d             1079 main/binary-amd64/Packages
- d40eaa67c7f4542bff6f9425d7070de2f1f1f58e6f581ccb4c8a35ffc6338e852f00483cbf58c678134c2e329ea5ff4b2d68582935c5de1f0be26964751f275c              573 main/binary-amd64/Packages.gz
+ 3038006139f214622ed11da04ffe9080306bed4d9615d252dd1bd75d5860905ff2f7970408ef2e1d2fc89e2f1681dc953d278d85d570e215c22838f203ce26c8              573 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEK93HxBTdoYsEDIDigpLk+9HS0LcFAmsscqcACgkQgpLk+9HS
-0Ldh0hAAh+J3Vl/dSrNAEAZ8yYZI+ejsiW2zgu4yj3zPQnkjb3h370IiLrfoli5X
-D76o9m3KbuUBlBt/o5sfJnUP6OdYFmQk3L6sJEcp1YlSPtZm1e9shzTOQzcmEVRy
-T8DIaMH7PcfjWQ3wbypy1TvoRrKjMO8hynqlAiSIe6mdFFIo4If/Oa14GxJ7wxbI
-uE56ey86APbPUa4VCaeppP0IzHuKb5zZhra+nKqDvRebf95oRS9HfgHpGd6w164n
-VD7KZiL+Gs/Z9ZHkLQ/3/5OQTiOkFVHC3N00YRflA6mVRHSucPy2keq2467ypzn9
-wtiZCMLsFdy9oLFcptLYtyhloYKhzYGJn/2t77FrfqVJAHVce1VoolhYkcstMIVu
-BtgFd8AAZIt0iN/MQg+1r5GR5DRrud3UvN4NMVFT31VnN0IPnZrW+ztuIrNNRtUJ
-qfP3GKTOkQXAoR7nUIF6IPYv+G5FB4zcz+euXNpkwYwpoxreKJAgT8SrBbB36Z0r
-D9+BFxrQ8xXVf9SyoEo+tHFNeWUnennoF6spuvDtwnUMcqonAi0ZKXBkRmNDYLCp
-IeiKfT65h0n6tIzlBq7c+wbn4OCtPo6vjFdtCQ9K5hyWNSqlF5ufw1U3dT1izcgq
-ZUIEoiYRT7hQATfWMuopBG5bEBRZ9PXjTjOWdWp98kD9G8wYFQE=
-=KgAr
+iQIzBAEBCgAdFiEEK93HxBTdoYsEDIDigpLk+9HS0LcFAmss2e8ACgkQgpLk+9HS
+0LdM+A//aACeJ0MOUgXlsKLOMnVChJum9WNEEQkrWNiBdr1vcpJiTy68mp5P3MYL
+h9G3TCahmeAbtCN0uBKp3l74P4s1nqiJn2A0Wv+DqRbeXgRy+PtkUom1MCwNsdKE
+ZkR2ZuBW6lXe6QXI9hNXorQ5cVtYBHibQp1FqcswBouuFp8sPVBlL2UdmbCdkmV4
+VRGt3Ql0lK4GZxuJy2DOE2TinODU6v1S33+11n+jbvN/U2XfKrCZwcLatHgOsHal
+hF64gookCI7vwStsjTL+vwjD4XosFPVORrEJ3lh7aIndgPesbHX2vNy/C/4nrN/B
+CpuGTLvcOFeX6/UlnBoQ3hpLj7v/BueaQ76bKJPYA6bOm+PfxxOkZgxNWFkciVX+
+gtYEWq3ltwuYtJjHI+/Bk6K3dwta2Go94txHEUnbTtjin0W9CmLSqJXiUXBJDXg7
+ACXG+yqhIQGOODXPwwMeBlQieIokx338nkE2XSKKLrqDkrarAzCXDGs2zbWaMF4y
+S4pThW41JhTCHk2FWIrvVoTRfkn0F8/r0VyWtE37hURQwDjX2LrICS21GPPuCkAM
+9xIUra803e3coJFE7wh3FNgSOFXhVOwxN+Yc2tykfU2HAU60Vd8S7/Bd83BTOAME
+rMuAXwEeQolmwGouqTARMdU1uqZmLSH8SEDWg7CtbxZ+f2hjTKE=
+=K15+
 -----END PGP SIGNATURE-----
